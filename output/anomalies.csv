@@ -1,0 +1,51 @@
+source_file,source_row,reason,raw
+broker_a.csv,8,duplicate,"04/08/2026,MSFT,SELL,37,399.57,1.00"
+broker_a.csv,33,bad_date,"13/45/2026,NVDA,BUY,12,148.24,1.00"
+broker_a.csv,43,duplicate,"04/15/2026,AAPL,SELL,20,217.41,1.00"
+broker_a.csv,45,non_positive_quantity,"05/12/2026,AAPL,BUY,0,249.38,1.00"
+broker_a.csv,49,duplicate,"04/23/2026,NVDA,SELL,66,141.35,1.00"
+broker_b.csv,15,non_positive_price,"16.04.2026;ASML.NL;Buy;3;-5;EUR;2,50"
+broker_b.csv,40,unknown_currency,"11.05.2026;SAP.DE;Buy;7;277,83;XYZ;2,50"
+broker_b.csv,42,missing_ticker,"12.05.2026;;Sell;10;279,58;EUR;2,50"
+broker_c.json,7,duplicate,"{
+          ""fill_id"": ""C-1003-1"",
+          ""executed_at"": ""2026-04-13T12:49:02+02:00"",
+          ""quantity"": ""10"",
+          ""price"": 104.98,
+          ""fee"": 0.42
+        }"
+broker_c.json,9,duplicate,"{
+          ""fill_id"": ""C-1003-1"",
+          ""executed_at"": ""2026-04-13T12:49:03+02:00"",
+          ""quantity"": ""10"",
+          ""price"": 104.98,
+          ""fee"": 0.42
+        }"
+broker_c.json,10,duplicate,"{
+          ""fill_id"": ""C-1003-1"",
+          ""executed_at"": ""2026-04-13T12:49:03+02:00"",
+          ""quantity"": ""10"",
+          ""price"": 104.98,
+          ""fee"": 0.42
+        }"
+broker_c.json,13,sell_exceeds_holdings,"{
+          ""fill_id"": ""C-1005-1"",
+          ""executed_at"": ""2026-04-16T17:57:03Z"",
+          ""quantity"": ""50"",
+          ""price"": 216.19,
+          ""fee"": 4.32
+        }"
+broker_c.json,19,unparseable_number,"{
+          ""fill_id"": ""C-1009-3"",
+          ""executed_at"": ""2026-04-22T09:53:36Z"",
+          ""quantity"": ""1O"",
+          ""price"": 395.61,
+          ""fee"": 1.58
+        }"
+broker_c.json,24,bad_side,"{
+          ""fill_id"": ""C-1012-1"",
+          ""executed_at"": ""2026-04-24T08:59:33Z"",
+          ""quantity"": ""18"",
+          ""price"": 100.12,
+          ""fee"": 0.72
+        }"
